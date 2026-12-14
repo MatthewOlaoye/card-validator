@@ -25,7 +25,7 @@ tests/             # Automated tests
 
 3. Installation & Setup
 i. Clone the repository
-git clone https://github.com/EnergyFuseTech24/card-validator.git
+git clone https://github.com/MatthewOlaoye/card-validator.git
 cd card-validator
 ii. Install dependencies
 npm install
